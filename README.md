@@ -1,95 +1,91 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=165&color=0:0D9488,100:1e3a8a&text=Hey%20there&reversal=false&descSize=14&descAlignY=56&animation=fadeIn&fontColor=ffffff&fontSize=35&fontAlignY=35&" />
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=I'm%20Omid%20Bagheri;Full-Stack%20Web%20Developer;Next.js%20%7C%20TypeScript%20%7C%20Tailwind;Building%20fast%2C%20modern%20web%20apps;&font=Fira%20Code&center=true&width=800&height=70&duration=2500&pause=1200&color=0D9488&vCenter=true&size=30" />
-</p>
-
-
-## About Me
-
-I didn't start coding in a classroom. I started in WordPress — building sites for clients, learning what real businesses need. But I hit a ceiling. I wanted more control, cleaner code, better performance.
-
-- **Front-End Development** with Next.js 16, TypeScript, and Tailwind CSS v4
-- Building with **Shadcn/ui** and **Sveltia CMS** for Git-based content management
-- Co-founder of **B-Square** — a two-person team building fast, modern websites
-- Learned React during internet blackouts — no npm, no docs, no Stack Overflow
-- I care about **performance**, **clean architecture**, and **shipping real products**
-
-## Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D9488,100:1E3A8A&text=Omid%20Bagheri&desc=Frontend%20%2B%20Payload%20CMS%20Developer&descSize=16&descAlignY=58&animation=fadeIn&fontColor=ffffff&fontSize=42&fontAlignY=38" alt="Omid Bagheri — Frontend and Payload CMS Developer" />
 
 <p align="center">
-
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" width="45" title="Next.js"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" width="45" title="React"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" width="45" title="TypeScript"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" width="45" title="JavaScript"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" width="45" title="Tailwind CSS"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" width="45" title="HTML5"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" width="45" title="CSS3"/>
-
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" width="45" title="Node.js"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" width="45" title="Next.js API Routes"/>
-
-  <img src="https://avatars.githubusercontent.com/u/108468352?s=48&v=4" width="45" title="Drizzle ORM"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" width="45" title="PostgreSQL"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original.svg" width="45" title="SQLite"/>
-  
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vercel/vercel-original.svg" width="45" title="Vercel"/>
-  <img src="https://avatars.githubusercontent.com/u/77690634?s=48&v=4" width="45" title="Neon"/>
-
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45" title="Git"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" width="45" title="GitHub"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" width="45" title="VS Code"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" width="45" title="Postman"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" width="45" title="Figma"/>
-
-</p>
-
-## What I Can Help With
-
-- **Modern websites & landing pages** — Next.js + Tailwind, fast and SEO-ready
-- **WordPress to Next.js migration** — better performance, lower costs
-- **Front-end architecture** — clean components, forms, responsive design
-
-## Current Direction
-
-- Building **EnvBox** — an encrypted environment variable manager for teams (CLI + Dashboard + AES-256)
-- Collaborating closely with my brother to build complete full-stack applications
-- Learning PostgreSQL, Drizzle ORM, and Better-Auth through real projects like EnvBox
-- Exploring testing (Vitest + Playwright) and Docker for professional deployment
-
-If you're looking for a developer who writes clean code, cares about performance, and can ship under real constraints — feel free to reach out.
-
-**Let's build something great together.**
-
-<p align="center">
-  <table align="center">
-    <tr>
-      <td align="center" width="80">
-        <a href="https://www.linkedin.com/in/omid-baghery/" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/linkedin.svg" width="48" height="48" alt="LinkedIn"/>
-        </a>
-      </td>
-      <td align="center" width="80">
-        <a href="mailto:omid.b193@gmail.com" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/gmail.svg" width="48" height="48" alt="Gmail"/>
-        </a>
-      </td>
-      <td align="center" width="80">
-        <a href="https://t.me/theycallhimhope" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/telegram.svg" width="48" height="48" alt="Telegram"/>
-        </a>
-      </td>
-      <td align="center" width="80">
-        <a href="https://b-square.vercel.app/" target="_blank">
-          <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="B-Square Site"/>
-        </a>
-      </td>
-    </tr>
-  </table>
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=I+build+designed%2C+manageable+websites;Next.js+%7C+TypeScript+%7C+Payload+CMS;Building+Bscenius+and+EnvBox;Omid+means+hope+%E2%80%94+%40theycallhimhope&font=Fira+Code&center=true&width=800&height=60&duration=2600&pause=1200&color=0D9488&vCenter=true&size=24" alt="I build designed, manageable websites with Next.js, TypeScript and Payload CMS" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/omid-baghery/omid-baghery/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <a href="https://www.linkedin.com/in/omid-baghery/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/theycallhimhope"><img src="https://img.shields.io/badge/X-%40theycallhimhope-000000?style=for-the-badge&logo=x&logoColor=white" alt="X — @theycallhimhope" /></a>
+  <a href="mailto:omid.b193@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Omid" /></a>
 </p>
+
+## What I do
+
+I build web products with **Next.js, TypeScript and Payload CMS**. My strongest side is frontend and CMS: turning designs into fast interfaces and building content structures that editors can manage easily.
+
+I also work with **NestJS, Node.js, PostgreSQL and REST APIs**, using **Docker and Linux** in my workflow. I want to understand the complete product, not only the interface. My WordPress background taught me what editors need; Payload lets me combine that with real code and design freedom.
+
+| Frontend & CMS | Backend & Data | Engineering |
+| --- | --- | --- |
+| Design implementation | REST API development | Clean, feature-based architecture |
+| Payload collections, hooks and access control | Authentication and role-based access | Working with AI agents through clear rules |
+| Localization and live preview | Database modeling with PostgreSQL | Docker and Linux workflows |
+| Multilingual, SEO-ready websites | NestJS modular architecture | Testing and documenting real projects |
+
+## Selected work
+
+### [Bscenius](https://www.bscenius.com)
+
+A small studio I run with my brother Amin. We build fast, multilingual, SEO-ready websites and videos for small teams. I lead the development side and I am currently redesigning our own site in public.
+
+`Next.js` `Payload CMS` `next-intl` `PostgreSQL`
+
+### [EnvBox](https://github.com/omid-baghery/envbox)
+
+Open-source tool for sharing `.env` files with encrypted storage, expiring invite tokens and a CLI. Built end to end, with a documented security model and tests.
+
+`Next.js` `TypeScript` `Encryption` `CLI` `Open Source`
+
+I have also collaborated on the backend of a multi-tenant accounting system built with NestJS.
+
+## Tech stack
+
+**Frontend & CMS**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="42" height="42" title="Next.js" alt="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" title="React" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" height="42" title="TypeScript" alt="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" title="Tailwind CSS" alt="Tailwind CSS" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="42" height="42" title="Figma" alt="Figma" />
+  <img src="https://img.shields.io/badge/Payload%20CMS-000000?style=for-the-badge&logo=payloadcms&logoColor=white" alt="Payload CMS" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+</p>
+
+**Backend & Data**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="42" height="42" title="NestJS" alt="NestJS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" height="42" title="Node.js" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" height="42" title="PostgreSQL" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+</p>
+
+**DevOps & Tools**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42" height="42" title="Docker" alt="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="42" height="42" title="Linux" alt="Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="42" height="42" title="Vercel" alt="Vercel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" title="Git" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" height="42" title="GitHub" alt="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="42" height="42" title="Postman" alt="Postman" />
+</p>
+
+## Where I am going
+
+I am becoming a stronger full-stack developer while keeping my frontend and CMS edge. Right now, I focus on NestJS architecture, Docker and Linux, and better design implementation.
+
+I learn by building and documenting real projects, working with AI agents through clear rules and architecture. If you are building with Next.js, Payload or NestJS, I would be happy to connect.
+
+**Let's build something useful.**
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omid-baghery/omid-baghery/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omid-baghery/omid-baghery/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/omid-baghery/omid-baghery/output/pacman-contribution-graph.svg" />
+  </picture>
+</div>
